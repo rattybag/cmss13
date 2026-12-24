@@ -66,7 +66,8 @@ SUBSYSTEM_DEF(item_cleanup)
 		if(moob.loc.z in z_levels) //living mob is on the proper Z-level
 			qdel(moob)
 
-/proc/add_to_garbage(atom/a)
+/proc/add_to_garbage(obj/a)
+	a.garbage = TRUE // so obj/Destroy knows to remove it
 	addToListNoDupe(GLOB.item_cleanup_list, a)
 
 /proc/remove_from_garbage(atom/a)

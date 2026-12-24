@@ -439,6 +439,8 @@
 /// Temporarily disabled due to an unsupported turf return.
 /// Enabled when another node is succesfully built next to it.
 /obj/effect/alien/resin/building_node/proc/set_temp_disable(set_to = TRUE)
+	if(temp_disable == set_to)
+		return
 	temp_disable = set_to
 	if(temp_disable)
 		clear_fill_spots()

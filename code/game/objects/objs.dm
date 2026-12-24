@@ -46,7 +46,8 @@
 	if(buckled_mob)
 		unbuckle()
 	. = ..()
-	remove_from_garbage(src)
+	if(garbage)
+		remove_from_garbage(src)
 
 /obj/vv_get_dropdown()
 	. = ..()
