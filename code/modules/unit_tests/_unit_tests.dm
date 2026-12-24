@@ -89,6 +89,7 @@
 #include "savefile_importing.dm"
 #include "map_sanity.dm"
 #include "missing_icons.dm"
+#include "queen_eye.dm"
 #include "resist.dm"
 #include "spawn_humans.dm"
 #include "spritesheets.dm"
